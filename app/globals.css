@@ -62,7 +62,7 @@ dialog:after {
   position: fixed;
   inset: 0;
   background: #dec69b;
-  mask: url(/toner.svg);
+  mask: url(./toner.svg);
   opacity: 0.045;
   pointer-events: none;
   z-index: 15;
@@ -161,7 +161,7 @@ header button {
   transform-origin: left;
   transform: scaleX(0.69);
   margin: 0.11em 0 0.18em -0.044em;
-  mask-image: url(/toner.svg), linear-gradient(#000e, #000e);
+  mask-image: url(./toner.svg), linear-gradient(#000e, #000e);
 }
 .intro p,
 .final p,
@@ -795,7 +795,7 @@ summary {
 .print {
   display: block;
   width: 100%;
-  mask-image: url(/toner.svg), linear-gradient(#000d, #000d);
+  mask-image: url(./toner.svg), linear-gradient(#000d, #000d);
 }
 @media (max-aspect-ratio: 1/1) and (max-height: 740px) {
   .tower {

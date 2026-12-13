@@ -1,12 +1,11 @@
 import type { NextConfig } from "next"
+
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ""
+
 const nextConfig: NextConfig = {
   devIndicators: { buildActivity: false, appIsrStatus: false },
-  async redirects() {
-    return ["oss", "atlas", "lab", "notes", "colophon", "collections"].map((section) => ({
-      source: "/" + section + "/:path*",
-      destination: "/",
-      permanent: false,
-    }))
-  },
+  basePath,
+  output: basePath ? "export" : undefined,
 }
+
 export default nextConfig

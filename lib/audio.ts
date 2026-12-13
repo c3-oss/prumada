@@ -225,7 +225,7 @@ export function foley(kind: "shutter" | "fold" | "plug" | "turn" | "pencil" | "w
 
 const tapes = new Map<string, Promise<AudioBuffer>>()
 export async function readTape(id: string | number, pt: boolean, signal: AbortSignal) {
-  const url = "/sound/" + (pt ? "pt-" : "") + id + ".mp3"
+  const url = (process.env.NEXT_PUBLIC_BASE_PATH ?? "") + "/sound/" + (pt ? "pt-" : "") + id + ".mp3"
   if (!tapes.has(url))
     tapes.set(
       url,
