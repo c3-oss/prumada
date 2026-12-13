@@ -1,0 +1,24 @@
+Prumada
+https://github.com/c3-oss/prumada
+
+Caian Ertl dedicates the original code and documentation to the public
+domain under CC0 1.0 Universal. See LICENSE for the full text.
+
+Typefaces
+
+Bitter, Bodoni Moda and IBM Plex Mono use the SIL Open Font License 1.1.
+The font copyright notices and terms accompany the game in these files.
+
+  fonts/bitter-OFL.txt
+  fonts/bodoni-OFL.txt
+  fonts/ibm-plex-OFL.txt
+
+In the source tree, these files live under public/fonts/.
+
+Recordings
+
+The English and Brazilian Portuguese recordings in sound/ use macOS
+speech synthesis and FFmpeg. The dialogue and recording process live
+in lib/voices.ts and scripts/voices.mjs. The CC0 dedication covers the
+original code and documentation only. Third-party rights remain with
+their respective holders.
